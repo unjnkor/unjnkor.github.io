@@ -1,0 +1,25 @@
+title: yubin
+description: 배우고 만든 것을 기록하는 블로그
+url: "https://unjnkor.github.io"
+baseurl: ""
+lang: ko
+locale: ko_KR
+timezone: Asia/Seoul
+github_username: unjnkor
+author:
+  name: yubin
+
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

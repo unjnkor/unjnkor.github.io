@@ -1,0 +1,70 @@
+:root {
+  --bg: #fff; --text: #1d2529; --muted: #5d6a70; --line: #dfe4e6;
+  --accent: #0b6b62; --code-bg: #f3f6f6;
+  --kw: #8a3578; --str: #2c6b2f; --num: #9a4a10; --fn: #1f5fa8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14191b; --text: #e2e7e8; --muted: #9aa7ab; --line: #2d363a;
+    --accent: #6cc9bd; --code-bg: #1d2427;
+    --kw: #dc9acb; --str: #9acb94; --num: #e3a975; --fn: #8dbcf0;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body {
+  max-width: 44rem; margin: 0 auto; padding: 0 1.25rem;
+  background: var(--bg); color: var(--text);
+  font: 1.0625rem/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  word-break: keep-all; overflow-wrap: break-word;
+}
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
+h1 { font-size: 1.9rem; margin: 0 0 1rem; }
+
+.site-header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  gap: .5rem 1.5rem; padding: 1.75rem 0; margin-bottom: 2.5rem; border-bottom: 1px solid var(--line);
+}
+.site-title { font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
+.site-header nav { display: flex; gap: 1.25rem; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--accent); }
+.site-header nav a[aria-current] { font-weight: 600; }
+
+.intro { font-size: 1.5rem; margin-bottom: 2.5rem; }
+.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1rem; align-items: baseline; margin-bottom: 1.75rem; }
+.post-list time, .meta { color: var(--muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
+.post-list h2 { font-size: 1.2rem; margin: 0; }
+.post-list h2 a { color: var(--text); text-decoration: none; }
+.post-list h2 a:hover { color: var(--accent); text-decoration: underline; }
+.post-list p { margin: .25rem 0 0; color: var(--muted); }
+.tag-group { margin-top: 2.5rem; }
+.tag-group h2 { font-size: 1.2rem; }
+
+.post-header { margin-bottom: 2.5rem; }
+.post-header h1 { margin-bottom: .5rem; }
+.meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; }
+.prose h2 { font-size: 1.4rem; margin: 2.5rem 0 .75rem; }
+.prose h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+.prose img { max-width: 100%; height: auto; }
+.prose blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var(--line); color: var(--muted); }
+.prose table { display: block; overflow-x: auto; border-collapse: collapse; }
+.prose th, .prose td { padding: .5rem .75rem; border-bottom: 1px solid var(--line); text-align: left; }
+code { font: .9em/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--code-bg); padding: .15em .35em; border-radius: 4px; }
+pre { background: var(--code-bg); padding: 1rem 1.25rem; border-radius: 6px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+.highlight .k, .highlight .kn, .highlight .kd, .highlight .kc, .highlight .ow, .highlight .nt { color: var(--kw); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sa, .highlight .sd { color: var(--str); }
+.highlight .m, .highlight .mi, .highlight .mf { color: var(--num); }
+.highlight .nf, .highlight .nc, .highlight .nb { color: var(--fn); }
+.highlight .c, .highlight .c1, .highlight .cm { color: var(--muted); }
+
+.post-nav { display: flex; justify-content: space-between; gap: 1.5rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.post-nav span { display: block; color: var(--muted); font-size: .9rem; }
+.post-nav .next { margin-left: auto; text-align: right; }
+.site-footer { display: flex; gap: 1.25rem; margin-top: 5rem; padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--line); }
+.site-footer a { color: var(--muted); }
+@media (max-width: 32rem) { .post-list li { grid-template-columns: 1fr; } }
