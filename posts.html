@@ -1,0 +1,19 @@
+---
+layout: default
+title: 전체 게시글
+permalink: /posts/
+---
+<h1>전체 게시글</h1>
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+    <div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 120 }}</p>
+    </div>
+  </li>
+  {% else %}
+  <li>아직 글이 없습니다.</li>
+  {% endfor %}
+</ul>

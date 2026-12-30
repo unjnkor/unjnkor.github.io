@@ -1,0 +1,10 @@
+# 첫 화면에 보이는 폴더 목록
+# series: 글 위쪽에 적은 series 값과 같으면 글 수를 셉니다. 비우면 전체 글 수입니다.
+- name: 위클리페이퍼
+  url: /위클리페이퍼/
+  description: 매주 쓴 위클리 페이퍼 모음
+  series: weekly-paper
+
+- name: 전체 게시글
+  url: /posts/
+  description: 모든 글을 최신순으로 보기
