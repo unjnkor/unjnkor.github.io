@@ -17,4 +17,4 @@ permalink: /위클리페이퍼/11/
 
 이 문제를 해결하기에 앞서서 정말 모드 붕괴인지 확인하는 방법은 다음과 같습니다.
 
-고정된 잠재 벡터로 에폭마다 생성 결과를 비교하고 FID와 생성 모델용 재현율, recall을 함께 봅니다. 이미지 품질은 괜찮은데 recall만 떨어진다면 모드 붕괴가 아닌 다양성 문제로 판단할 수 있습니다. 확인이 끝난 다음 만약 모드 붕괴가 확실하다면 minibatch standard deviation으로 판별자가 배치의 다양성을 보게 하고 spectral normalization, TTUR, WGAN-GP로 학습을 안정화하는 순서로 대응하겠습니다.
+고정된 잠재 벡터로 에폭마다 생성 결과를 비교하고 FID와 생성 모델용 재현율, recall을 함께 봅니다. 이미지 품질은 괜찮은데 recall만 떨어진다면 생성 결과의 다양성이 부족하다는 뜻이므로 모드 붕괴를 의심할 수 있습니다. 확인이 끝난 다음 만약 모드 붕괴가 확실하다면 minibatch standard deviation으로 판별자가 배치의 다양성을 보게 하고 spectral normalization, TTUR, WGAN-GP로 학습을 안정화하는 순서로 대응하겠습니다.
