@@ -28,7 +28,7 @@ h1 { font-size: 1.9rem; margin: 0 0 1rem; }
   gap: .5rem 1.5rem; padding: 1.75rem 0; margin-bottom: 2.5rem; border-bottom: 1px solid var(--line);
 }
 .site-title { font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.site-header nav { display: flex; gap: 1.25rem; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .site-header nav a { color: var(--muted); text-decoration: none; }
 .site-header nav a:hover, .site-header nav a[aria-current] { color: var(--accent); }
 .site-header nav a[aria-current] { font-weight: 600; }
@@ -48,6 +48,7 @@ h1 { font-size: 1.9rem; margin: 0 0 1rem; }
 .post-header h1 { margin-bottom: .5rem; }
 .meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; }
 .prose h2 { font-size: 1.4rem; margin: 2.5rem 0 .75rem; }
+.weekly-paper h2 { font-size: 1.2rem; line-height: 1.55; text-wrap: pretty; }
 .prose h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
 .prose img { max-width: 100%; height: auto; }
 .prose blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var(--line); color: var(--muted); }

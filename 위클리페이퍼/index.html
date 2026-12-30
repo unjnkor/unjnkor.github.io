@@ -1,0 +1,19 @@
+---
+layout: default
+title: 위클리페이퍼
+description: 매주 쓴 위클리 페이퍼 모음
+permalink: /위클리페이퍼/
+---
+<h1>위클리페이퍼</h1>
+{% assign papers = site.posts | where: "series", "weekly-paper" %}
+<ul class="post-list">
+  {% for post in papers %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+    <div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.description }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

@@ -13,6 +13,7 @@
     <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav aria-label="주 메뉴">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>글</a>
+      <a href="{{ '/위클리페이퍼/' | relative_url }}"{% if page.url == '/위클리페이퍼/' or page.series == 'weekly-paper' %} aria-current="page"{% endif %}>위클리페이퍼</a>
       <a href="{{ '/tags/' | relative_url }}"{% if page.url == '/tags/' %} aria-current="page"{% endif %}>태그</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>소개</a>
     </nav>
